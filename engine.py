@@ -50,7 +50,7 @@ from faster_whisper import WhisperModel
 
 gpu = False
 model = WhisperModel(
-    "base" if gpu else "tiny",
+    "small",
     device="cuda" if gpu else "cpu",
     compute_type="float16" if gpu else "int8"
 )
