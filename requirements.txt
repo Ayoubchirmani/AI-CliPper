@@ -1,0 +1,7 @@
+streamlit
+yt-dlp[default,deno]
+sentence-transformers
+faster-whisper
+opencv-python-headless
+scipy
+numpy
